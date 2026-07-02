@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1781797730432,
+      "tag": "0000_tan_darkstar",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1781797966696,
+      "tag": "0001_massive_triton",
+      "breakpoints": true
+    }
+  ]
+}
